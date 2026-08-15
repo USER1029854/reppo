@@ -1,0 +1,10 @@
+{
+  "label": "REPPO AgentTokenV2 (EIP-1167 clone at 0xff8104..., logic at 0x7BaB5D...)",
+  "ContractName": "AgentTokenV2",
+  "CompilerVersion": "v0.8.26+commit.8a97fa7a",
+  "OptimizationUsed": "1",
+  "Proxy": "0",
+  "Implementation": "",
+  "SimilarMatch": "",
+  "ContractFileName": "contracts/virtualPersona/AgentTokenV2.sol"
+}

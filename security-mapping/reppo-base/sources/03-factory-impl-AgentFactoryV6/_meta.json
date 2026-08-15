@@ -1,0 +1,10 @@
+{
+  "label": "Factory implementation 0xbc9f9cf21e15858c779634fbcf09da571632144d (AgentFactoryV6)",
+  "ContractName": "AgentFactoryV6",
+  "CompilerVersion": "v0.8.26+commit.8a97fa7a",
+  "OptimizationUsed": "1",
+  "Proxy": "0",
+  "Implementation": "",
+  "SimilarMatch": "",
+  "ContractFileName": "contracts/virtualPersona/AgentFactoryV6.sol"
+}

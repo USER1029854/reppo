@@ -1,0 +1,10 @@
+{
+  "label": "Uniswap V2 Router02 0x4752ba5dbc23f44d87826276bf6fd6b1c372ad24",
+  "ContractName": "UniswapV2Router02",
+  "CompilerVersion": "v0.6.6+commit.6c089d02",
+  "OptimizationUsed": "1",
+  "Proxy": "0",
+  "Implementation": "",
+  "SimilarMatch": "",
+  "ContractFileName": "lib/v2-periphery/contracts/UniswapV2Router02.sol"
+}

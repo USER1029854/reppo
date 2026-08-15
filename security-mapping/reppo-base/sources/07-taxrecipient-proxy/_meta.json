@@ -1,0 +1,10 @@
+{
+  "label": "Tax recipient proxy 0x7e26173192d72fd6d75a759f888d61c2cdbb64b1 (TransparentUpgradeableProxy)",
+  "ContractName": "TransparentUpgradeableProxy",
+  "CompilerVersion": "v0.8.20+commit.a1b79de6",
+  "OptimizationUsed": "1",
+  "Proxy": "1",
+  "Implementation": "0xb7a6c94b6c388e885b148da4b505ab2997bad72b",
+  "SimilarMatch": "",
+  "ContractFileName": "@openzeppelin/contracts/proxy/transparent/TransparentUpgradeableProxy.sol"
+}

@@ -1,0 +1,10 @@
+{
+  "label": "Vault implementation 0x28e667dc522286fc9d7811f0c141491dfa80a156 (BondingV2 - shared launchpad, NOT a dedicated vault)",
+  "ContractName": "BondingV2",
+  "CompilerVersion": "v0.8.26+commit.8a97fa7a",
+  "OptimizationUsed": "1",
+  "Proxy": "0",
+  "Implementation": "",
+  "SimilarMatch": "",
+  "ContractFileName": "contracts/launchpadv2/BondingV2.sol"
+}

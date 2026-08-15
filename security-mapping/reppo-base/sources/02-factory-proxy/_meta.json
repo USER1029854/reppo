@@ -1,0 +1,10 @@
+{
+  "label": "Virtuals Factory proxy 0xfc949b4c0852058a6c7529e5b1dcb65f2bf821d3 (TransparentUpgradeableProxy)",
+  "ContractName": "TransparentUpgradeableProxy",
+  "CompilerVersion": "v0.8.29+commit.ab55807c",
+  "OptimizationUsed": "1",
+  "Proxy": "1",
+  "Implementation": "0xbc9f9cf21e15858c779634fbcf09da571632144d",
+  "SimilarMatch": "",
+  "ContractFileName": "@openzeppelin/contracts/proxy/transparent/TransparentUpgradeableProxy.sol"
+}

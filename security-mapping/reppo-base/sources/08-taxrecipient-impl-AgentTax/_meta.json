@@ -1,0 +1,10 @@
+{
+  "label": "Tax recipient implementation 0xb7a6c94b6c388e885b148da4b505ab2997bad72b (AgentTax - shared tax manager)",
+  "ContractName": "AgentTax",
+  "CompilerVersion": "v0.8.26+commit.8a97fa7a",
+  "OptimizationUsed": "1",
+  "Proxy": "0",
+  "Implementation": "",
+  "SimilarMatch": "",
+  "ContractFileName": "contracts/tax/AgentTax.sol"
+}

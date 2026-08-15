@@ -1,0 +1,10 @@
+{
+  "label": "Vault proxy 0xc3538ddd84619e761b4c03caf2f785f79889958d (TransparentUpgradeableProxy)",
+  "ContractName": "TransparentUpgradeableProxy",
+  "CompilerVersion": "v0.8.29+commit.ab55807c",
+  "OptimizationUsed": "1",
+  "Proxy": "1",
+  "Implementation": "0x28e667dc522286fc9d7811f0c141491dfa80a156",
+  "SimilarMatch": "0x798B4C434c511E1889E7880b5Ea36d7c4c54ecfe",
+  "ContractFileName": "@openzeppelin/contracts/proxy/transparent/TransparentUpgradeableProxy.sol"
+}

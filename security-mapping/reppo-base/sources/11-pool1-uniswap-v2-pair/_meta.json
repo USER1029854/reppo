@@ -1,0 +1,10 @@
+{
+  "label": "Pool1: REPPO/VIRTUAL Uniswap V2 Pair 0x70000c1cb3ee34a7323211607ac3162665b49549",
+  "ContractName": "UniswapV2Pair",
+  "CompilerVersion": "v0.5.16+commit.9c3226ce",
+  "OptimizationUsed": "1",
+  "Proxy": "0",
+  "Implementation": "",
+  "SimilarMatch": "0xde66c35e01ed8e619bf092352338ef94f2327337",
+  "ContractFileName": ""
+}

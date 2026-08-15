@@ -1,0 +1,10 @@
+{
+  "label": "Factory ProxyAdmin 0xae464c714c95b62ae36c0d6d6cb952e3cb860f6e",
+  "ContractName": "ProxyAdmin",
+  "CompilerVersion": "v0.8.29+commit.ab55807c",
+  "OptimizationUsed": "1",
+  "Proxy": "0",
+  "Implementation": "",
+  "SimilarMatch": "0x952862f0a68462Fc5ae08851C8B397f3Ee397281",
+  "ContractFileName": "@openzeppelin/contracts/proxy/transparent/ProxyAdmin.sol"
+}

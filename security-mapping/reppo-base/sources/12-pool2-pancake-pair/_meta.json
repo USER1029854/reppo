@@ -1,0 +1,10 @@
+{
+  "label": "Pool2: REPPO/VIRTUAL PancakeSwap V2 Pair 0xe4f77967b1675f0b8ce9dc484178c86600512c90",
+  "ContractName": "PancakePair",
+  "CompilerVersion": "v0.5.16+commit.9c3226ce",
+  "OptimizationUsed": "1",
+  "Proxy": "0",
+  "Implementation": "",
+  "SimilarMatch": "0xeaa13b4f85a98e6ccaf65606361bd590e98de2cb",
+  "ContractFileName": ""
+}
